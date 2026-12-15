@@ -55,7 +55,7 @@
     (()=>{
       const ladders={3:22,8:30,20:41,28:55,36:57,51:72,71:92,80:99};
       const snakes={17:4,32:10,48:26,62:18,64:60,88:67,95:75,97:78};
-      const faces=['âš€','âš','âš‚','âšƒ','âš„','âš…'];
+      const faces=Array.from({length:6},(_,i)=>String.fromCharCode(0x2680+i));
       const board=document.getElementById('board'),tokens=document.createElement('div');tokens.className='tokens';tokens.innerHTML='<span class="token p1" id="token-0">Y</span><span class="token p2" id="token-1">C</span>';
       const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','board-overlay');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');
       let snakeCount=0;const players=[1,1],names=['You','Computer'];let turn=0,locked=false,finished=false;
